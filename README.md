@@ -5,13 +5,6 @@ It uses the [`speed_test_dart`](https://pub.dev/packages/speed_test_dart) packag
 
 ---
 
-## 📸 Preview
-
-> _(You can add a screenshot or GIF here later)_  
-> Example:  
-> ![App Screenshot](assets/screenshot.png)
-
----
 
 ## 🧠 Features
 
@@ -38,7 +31,7 @@ It uses the [`speed_test_dart`](https://pub.dev/packages/speed_test_dart) packag
 
 internet_speed_tracker/
 ├── lib/
-│ └── main.dart # Main source code
+│     └── main.dart # Main source code
 ├── pubspec.yaml # Dependencies
 ├── .gitignore # Ignored files
 └── README.md # Project documentation
