@@ -1,0 +1,13 @@
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-plugins-file
+.flutter-apply-replacements
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
